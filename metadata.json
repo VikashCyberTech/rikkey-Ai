@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Copy of Copy of RickyAI OS",
+  "description": "An advanced, AI-powered web OS interface simulating the Rikkey assistant. Features natural language command processing, a virtual file system, and system controls powered by Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
